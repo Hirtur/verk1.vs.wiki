@@ -2,3 +2,8 @@
 
 það voru nokkur vandamál og eitthvað sem eins og hvort að arduinoin mun passa í kassan út af hvað lítil kassin er eða hvort að "húrðin" virkar hjá mér og hvort göttin sem ég gerði i kassanum voru nógu stór eða á réttum stað.
 
+file:///C:/Users/Hjörtur/OneDrive/Myndir/Saved%20Pictures/verk%20skoli%20mynd%201.PNG
+
+file:///C:/Users/Hjörtur/OneDrive/Myndir/Saved%20Pictures/verk%20mynd%202.PNG
+
+file:///C:/Users/Hjörtur/OneDrive/Myndir/Saved%20Pictures/verk%20mynd%203.PNG
