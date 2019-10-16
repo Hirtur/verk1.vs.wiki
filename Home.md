@@ -1,0 +1,1 @@
+það voru nokkur vandamál 
