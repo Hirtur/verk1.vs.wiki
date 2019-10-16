@@ -1,1 +1,1 @@
-það voru nokkur vandamál 
+það voru nokkur vandamál og eitthvað sem eins og hvort að arduinoin mun passa í kassan út af hvað lítil kassin er eða hvort að "húrðin" virkar hjá mér og hvort göttin sem ég gerði i kassanum voru nógu stór eða á réttum stað.
