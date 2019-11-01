@@ -4,6 +4,6 @@
 
 ![mynd1](https://github.com/Hirtur/verk1.vs/blob/master/verk%20mynd%202.PNG)
 
-file:///C:/Users/Hjörtur/OneDrive/Myndir/Saved%20Pictures/verk%20mynd%202.PNG
+![mynd 2](https://github.com/Hirtur/verk1.vs/blob/master/verk%20mynd%203.PNG)
 
 file:///C:/Users/Hjörtur/OneDrive/Myndir/Saved%20Pictures/verk%20mynd%203.PNG
