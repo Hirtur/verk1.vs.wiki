@@ -7,3 +7,5 @@
 ![mynd 2](https://github.com/Hirtur/verk1.vs/blob/master/verk%20mynd%203.PNG)
 
 ![mynd 3](https://github.com/Hirtur/verk1.vs/blob/master/verk%20skoli%20mynd%201.PNG)
+
+[tinker](https://www.tinkercad.com/things/9I2ZbGdoDVG-hjortur/edit)
